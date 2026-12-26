@@ -162,12 +162,12 @@
       '<p><b>Navya Juneja.</b> Two years in payments at PhonePe — routing, settlement, reconciliation — then 0→1 products with real users. Every number on this page says where it came from.</p>' +
       '<div class="bnr-cta"><button class="btn dk" data-act="hire">Order now ' + I.chev + '</button><a class="btn wt" href="#/cn/all">Browse ' + D.products.length + " cases</a></div>" +
       '<small class="tc">*10 minutes to read the portfolio. Joining is immediate.</small></div>' +
-      '<div class="bnr-v" aria-hidden="true"><div class="pack"><div class="pack-top">' + wordmark(true) + '<span>FRESH · PM</span></div><img src="assets/portrait.jpg" alt=""><div class="pack-b"><b>Navya Juneja</b><span>Net qty: 1 PM · ~3 yrs exp.</span></div><span class="pack-tag">₹15 Cr+<small>recovered</small></span></div>' +
-      '<div class="fl f1"><b>₹8 Cr / yr</b>saved via routing</div><div class="fl f2"><b>+4 pp</b>payment success</div>' +
+      '<div class="bnr-v" aria-hidden="true"><div class="pack"><div class="pack-top">' + wordmark(true) + '<span>FRESH · PM</span></div><img src="assets/portrait.jpg" alt=""><div class="pack-b"><b>Navya Juneja</b><span>Net qty: 1 PM · ~3 yrs exp.</span></div><span class="pack-tag">₹15 Cr<small>recovered</small></span></div>' +
+      '<div class="fl f1"><b>₹8 Cr / yr</b>projected savings</div><div class="fl f2"><b>+4 pp</b>payment success</div>' +
       '<div class="fl qr"><img src="assets/qr-linkedin.svg" alt=""><span><b>Scan to connect</b>LinkedIn</span></div></div></section>';
   }
   function offers() {
-    var O = [["pp-recon", "₹15 Cr+", "recovered from reconciliation", "#F3E8FF", "#5A189A"], ["pp-routing", "₹8 Cr / yr", "saved via payment routing", "#E7F8EE", "#13703A"], ["pp-golive", "−53%", "go-live time, Cards", "#FFF1E6", "#9A3D00"], ["h2h", "~$110K", "in 2 months at 6x ROAS", "#FFE8EF", "#B0103E"]];
+    var O = [["pp-recon", "₹15 Cr", "excess charges recovered", "#F3E8FF", "#5A189A"], ["pp-routing", "₹8 Cr / yr", "projected savings via routing", "#E7F8EE", "#13703A"], ["pp-golive", "−53%", "onboarding TAT, Cards", "#FFF1E6", "#9A3D00"], ["h2h", "~$110K", "in 2 months at 6x ROAS", "#FFE8EF", "#B0103E"]];
     return '<div class="offers">' + O.map(function (o) { return '<a href="#/pn/' + o[0] + '" style="background:' + o[3] + ";color:" + o[4] + '"><b>' + o[1] + "</b><span>" + o[2] + "</span>" + I.chev + "</a>"; }).join("") + "</div>";
   }
   function catTiles() {
@@ -292,7 +292,7 @@
     var mgr = D.orders.filter(function (o) { return o.org === "PhonePe"; });
     return '<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a>' + I.chev + "<span>PhonePe Store</span></nav>" +
       '<section class="bh"><img src="assets/logos/phonepe.svg" alt="PhonePe logo"><div><span class="bh-k">Brand store · 2 years</span><h1>PhonePe Payments Store</h1><p>Cards &amp; NetBanking · ₹500+ Cr TPV travel merchants · Jun 2023 – Jun 2025 · Bengaluru</p></div>' +
-      '<div class="bh-s"><div><b>₹15 Cr+</b><span>recovered</span></div><div><b>₹8 Cr</b><span>saved a year</span></div><div><b>+4 pp</b><span>payment success</span></div><div><b>95%</b><span>traffic migrated in 3 mo</span></div></div></section>' +
+      '<div class="bh-s"><div><b>₹15 Cr</b><span>recovered</span></div><div><b>₹8 Cr</b><span>projected savings a year</span></div><div><b>+4 pp</b><span>payment success</span></div><div><b>95%+</b><span>card traffic migrated in ~5 mo</span></div></div></section>' +
       '<section class="sec"><div class="sec-h"><h2>All products (' + pp.length + ')</h2></div><div class="grid g5">' + pp.map(card).join("") + "</div></section>" +
       '<section class="sec"><div class="sec-h"><h2>Store managers</h2></div><div class="mgr">' + mgr.map(function (o) {
         return '<div class="box"><div class="mgr-h"><img src="' + o.logo + '" alt=""><div><b>' + esc(o.title) + "</b><span>" + esc(o.when) + " · " + esc(o.where) + '</span></div></div><p>' + esc(o.body) + '</p><div class="bul">' + o.bullets.map(function (b) { return "<div><b>" + esc(b[0]) + "</b><span>" + esc(b[1]) + "</span></div>"; }).join("") + "</div></div>";
@@ -350,7 +350,7 @@
       '<a href="' + P.portfolio + '" target="_blank" rel="noopener">' + I.globe + "<span>Main portfolio</span>" + I.ext + "</a></div>" +
       '<button class="btn pk block lg" style="margin-top:18px" data-act="hire">Hire Navya</button>' +
       '<div class="qa"><a href="#/orders">' + I.bag + "Your orders</a><a href=\"#/cart\">" + I.cart + "Cart</a><a href=\"#/brand/phonepe\">" + I.star + "PhonePe Store</a></div></aside><div>" +
-      '<div class="cash"><div><small>Navya Cash</small><b>₹15 Cr+</b><span>recovered via reconciliation at PhonePe · Result</span></div><div><small>Zepto-style speed</small><b>95% in 3 mo</b><span>payment traffic migrated · Result</span></div></div>' +
+      '<div class="cash"><div><small>Navya Cash</small><b>₹15 Cr</b><span>recovered via reconciliation at PhonePe · Result</span></div><div><small>Zepto-style speed</small><b>95%+ in ~5 mo</b><span>card traffic migrated · Result</span></div></div>' +
       habitsBlock("How I work") +
       '<section class="sec"><div class="sec-h"><div><h2>Off the clock · Navya Cafe</h2><p>Freshly made, outside work.</p></div></div><div class="menu">' + D.offclock.map(function (o) { return "<div><b>" + esc(o[0]) + "</b><span>" + esc(o[1]) + "</span></div>"; }).join("") + "</div></section>" +
       '<section class="sec"><div class="sec-h"><h2>Help &amp; Support</h2></div><div class="faq">' + D.faq.map(function (f, i) { return "<details" + (i ? "" : " open") + "><summary>" + esc(f[0]) + I.chevD + "</summary><p>" + esc(f[1]) + "</p></details>"; }).join("") + "</div></section></div></div>";

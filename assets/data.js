@@ -50,9 +50,9 @@ window.NJ = {
       id: "reconos", code: "CASE-01", seller: "navya", cats: ["payments", "build", "seller"],
       name: "ReconOS — Revenue recovery for D2C brands",
       short: "ReconOS", kind: "Shipped product", badge: "Live", date: "Oct 2026 – present", sort: 202610,
-      price: { v: "17", u: "leakage checks", strike: "", off: "57 engine tests", prov: "built" },
+      price: { v: "15+", u: "leakage checks", strike: "", off: "57 engine tests", prov: "built" },
       hook: "Traces every order from sale to bank — and writes the claim email.",
-      poster: { bg: "#2A0E2E", fg: "#FFE0F2", accent: "#F43397", big: "17", small: "leakage checks · 6 gateways · 9 couriers" },
+      poster: { bg: "#2A0E2E", fg: "#FFE0F2", accent: "#F43397", big: "15+", small: "leakage checks · 6 gateways · 9 couriers" },
       media: [
         { type: "video", src: "assets/work/reconos-teaser.mp4", poster: "assets/work/reconos-teaser-poster.jpg", alt: "ReconOS, 30-second product teaser" }
       ],
@@ -64,14 +64,14 @@ window.NJ = {
         landed: "Live at reconos.in and in early access. No customers or recovered amounts yet — and the page says so."
       },
       details: [
-        ["My role", "Problem definition, scope, the checks themselves, pricing, and the build"],
+        ["My role", "Founder & Product Lead: problem definition, scope, the checks themselves, pricing, and the build"],
         ["Output", "Working product, 57 engine tests, live site, early-access sign-up"],
         ["Category", "Revenue recovery for Indian Shopify D2C brands · Live MVP"],
         ["When", "October 2026 – present"]
       ],
       metrics: [
         { v: "6 + 9", l: "gateways and couriers supported by name", p: "built" },
-        { v: "17", l: "leakage checks in five families", p: "built" },
+        { v: "15+", l: "leakage checks in five families", p: "built" },
         { v: "57", l: "engine tests — one fails if a planted leak is missed or a clean order is flagged", p: "built" }
       ],
       sections: [
@@ -143,9 +143,9 @@ window.NJ = {
       id: "mid", code: "CASE-03", seller: "navya", cats: ["payments", "process", "build"],
       name: "MID Procurement Automation — event-sourced ops system",
       short: "MID Procurement", kind: "System design & live build", badge: "Live build", date: "Sep 2026 – present", sort: 202609,
-      price: { v: "99.0%", u: "bank replies auto-applied", strike: "", off: "283 tests", prov: "modelled" },
+      price: { v: "99%", u: "bank replies auto-applied", strike: "", off: "283 tests", prov: "modelled" },
       hook: "Four teams, six banks, and nobody could say where the weeks went.",
-      poster: { bg: "#F3E8FF", fg: "#3B1361", accent: "#9F2089", big: "99.0%", small: "bank replies applied without a human" },
+      poster: { bg: "#F3E8FF", fg: "#3B1361", accent: "#9F2089", big: "99%", small: "bank replies applied without a human" },
       media: [
         { type: "img", src: "assets/work/mid-scorecard.png", alt: "Acquirer scorecard from the MID procurement dashboard" },
         { type: "img", src: "assets/work/mid-timeline.png", alt: "Per-request timeline with overlapping party clocks" }
@@ -159,15 +159,16 @@ window.NJ = {
       summary: {
         problem: "A merchant cannot go live until an acquiring bank issues a MID. Four teams and six banks touch every request, and the old tracker could show that a request was late but not where the time went.",
         did: "An event-sourced web app that times each party separately, reads bank replies out of the inbox, and checks intake data before it costs a bank cycle. Written up as a full PRD, with 283 tests.",
-        landed: "99.0% of bank replies applied without a human — measured on a seeded synthetic dataset (360 merchants, 1,376 requests, 626 bank emails), not live traffic."
+        landed: "99% of bank replies applied without a human — measured on a seeded synthetic dataset (1,250 records from 626 bank emails, 6 acquirers) at 100% precision, not live traffic."
       },
       details: [
-        ["My role", "Built end to end — data model, turnaround rules, bank reply parser, intake checks and dashboard"],
+        ["My role", "Founder & Product Lead. Built end to end: data model, turnaround rules, bank reply parser, intake checks and dashboard"],
         ["Output", "Working web application, tested against a seeded synthetic dataset"],
         ["Context", "MID procurement across Indian acquiring, generalised from operator experience · acquirer names invented"],
         ["When", "September 2026 – present"]
       ],
       metrics: [
+        { v: "99%", l: "automation at 100% precision, in synthetic testing on 1,250 records from 626 bank emails", p: "modelled" },
         { v: "~1,000", l: "requests a month, run by three people from a hand-updated sheet", p: "modelled" },
         { v: "30–40%", l: "of requests bounced by the bank for missing information", p: "modelled" },
         { v: "283", l: "tests, each one a rule from the PRD written down", p: "built" }
@@ -190,7 +191,7 @@ window.NJ = {
       id: "foundit", code: "CASE-04", seller: "mu", cats: ["seller", "gtm"],
       name: "Found It — Jaipur-sourced D2C brand, run on a weekly P&L",
       short: "Found It", kind: "Venture building · team venture", badge: "Real revenue", date: "Jul – Sep 2026", sort: 202607,
-      price: { v: "₹6.94 L", u: "revenue in 3 months", strike: "", off: "10.1% EBT", prov: "result" },
+      price: { v: "₹6.94 L", u: "revenue in 3 months", strike: "", off: "~₹4 L from B2B", prov: "result" },
       hook: "Sourcing from Jaipur workshops, selling at Gurugram stalls.",
       poster: { bg: "#FFF1D6", fg: "#5A2A00", accent: "#E8730C", big: "₹6.94 L", small: "revenue · 3 months · real customers" },
       media: [],
@@ -199,7 +200,7 @@ window.NJ = {
       summary: {
         problem: "Build an ethnic and lifestyle retail brand from nothing with a Masters' Union team: source from Jaipur workshops, sell at Gurugram stalls, and make it pay inside three months.",
         did: "Led sourcing, sales and people management, ran the venture on a weekly P&L, and opened a corporate gifting channel through cold emails and catalogues.",
-        landed: "₹6.94 L revenue in three months at 13.1% gross margin and 10.1% EBT, from real customers. The B2B gifting channel brought in 62% of it."
+        landed: "₹6.94 L revenue in three months at 13.1% gross margin, from real customers. The B2B gifting channel brought in 62% of it."
       },
       details: [
         ["My role", "Led sourcing, sales and people management"],
@@ -212,7 +213,6 @@ window.NJ = {
         { v: "₹4,33,900", l: "B2B corporate gifting (62%)", p: "result" },
         { v: "₹2,59,659", l: "B2C at stalls", p: "result" },
         { v: "13.1%", l: "gross margin", p: "result" },
-        { v: "10.1%", l: "EBT", p: "result" },
         { v: "~₹800", l: "average order value", p: "result" }
       ],
       sections: [
@@ -247,12 +247,12 @@ window.NJ = {
       summary: {
         problem: "WOW! Momo's packaged-foods business already sells frozen momos, cup and pouch noodles, ready-to-eat biryani and sauces. The brief: find the next category, and prove market gap, brand fit, size, SKUs, pricing and commercial viability.",
         did: "With a five-person Masters' Union team, we found the gap through customer interviews and a Reddit test: the shelf barely goes past Schezwan. I owned pricing, unit economics and SOM — the price ladder against the shelf, contribution for every SKU, and a pilot-first market size.",
-        landed: "WOW! World: three global-inspired masalas across six SKUs from ₹10 to ₹99, a ₹54 L gated pilot in nine quick-commerce clusters, and money back by 2028. Placed 3rd, pitching to WOW! Momo's CEO."
+        landed: "WOW! World: three global-inspired masalas across six SKUs from ₹10 to ₹99, a ₹54 L gated pilot in nine quick-commerce clusters, and money back by 2028. Placed 3rd of 60+ teams, pitching to WOW! Momo's CEO."
       },
       details: [
         ["My role", "Pricing, unit economics and SOM"],
         ["Team", "Saanvi Jindal, Yash Dhariwal, Tarushi Tyagi, Anjali Lodha & Navya Juneja"],
-        ["Pitched to", "WOW! Momo's CEO · placed 3rd"],
+        ["Pitched to", "WOW! Momo's CEO · placed 3rd of 60+ teams"],
         ["Research", "On-camera customer interviews in Delhi, an r/delhi thread, shelf and competitor pricing"],
         ["Note", "Pack designs are concept mock-ups made by the team"]
       ],
@@ -292,7 +292,7 @@ window.NJ = {
       summary: {
         problem: "A gateway that was the right choice this morning can be the wrong one this afternoon. Static rules keep sending traffic into a degraded path until a human notices — and by then the transactions are lost.",
         did: "The PRD for an MVP routing engine: success and guardrail metrics, six deliberate non-goals, edge cases, and a working prototype.",
-        landed: "A specification and prototype, not a shipped product. It generalises routing work I did at PhonePe that saved ₹8 Cr a year."
+        landed: "A specification and prototype, not a shipped product. It generalises routing work I did at PhonePe that identified ₹8 Cr in projected annual savings."
       },
       details: [
         ["My role", "Problem framing, PRD, success and guardrail metrics, scope boundaries"],
@@ -410,20 +410,21 @@ window.NJ = {
       id: "pp-routing", code: "PP-01", seller: "phonepe", cats: ["payments", "mall"],
       name: "Merchant payment routing across Cards & NetBanking",
       short: "Routing logic", kind: "PhonePe · Senior Ops Analyst", badge: "PhonePe", date: "2024 – 2025", sort: 202407,
-      price: { v: "₹8 Cr", u: "saved / year", strike: "", off: "+4 pp success", prov: "result" },
+      price: { v: "₹8 Cr", u: "projected savings / year", strike: "", off: "~78% → ~82% success", prov: "modelled" },
       hook: "Optimised acquiring-bank allocation and routing for ₹500+ Cr TPV travel merchants.",
-      poster: { bg: "#5F259F", fg: "#FFFFFF", accent: "#C9A8FF", big: "₹8 Cr", small: "annualised savings from routing" },
+      poster: { bg: "#5F259F", fg: "#FFFFFF", accent: "#C9A8FF", big: "₹8 Cr", small: "projected annual savings from routing" },
       media: [], links: [],
       zepto: "Routing decisions were made weekly, on SQL dashboards of success rates, bank traffic and error codes — the same loop behind every checkout success rate on a high-frequency app.",
       summary: {
         problem: "Travel merchants like ixigo and MakeMyTrip push ₹500+ Cr of TPV through card and netbanking rails, where the wrong acquirer allocation costs money and conversions every day.",
-        did: "Optimised acquiring-bank allocation and payment routing across Cards and NetBanking; A/B tested routes with Growth, Engineering, Success and Testing.",
-        landed: "₹8 Cr saved annually, and a +4 pp lift in travel payment success."
+        did: "Optimised acquiring-bank allocation and payment routing across Cards and NetBanking; ran SQL-led failure analysis and offer-mapping fixes, and A/B tested routes on split traffic to weigh performance uplift against processing cost.",
+        landed: "₹8 Cr identified in projected annual savings, travel payment success up from ~78% to ~82%, and routing that supported 13–15% annual travel TPV growth."
       },
       details: [["Role", "Senior Operations Analyst – Product & Payments"], ["When", "Jul 2024 – Jun 2025 · Bengaluru"], ["Partners", "Growth, Engineering, Success, Testing"]],
       metrics: [
-        { v: "₹8 Cr", l: "saved annually", p: "result" },
-        { v: "+4 pp", l: "travel payment success from A/B tested routes", p: "result" },
+        { v: "₹8 Cr", l: "projected annual savings from merchant-level routing and payment cost optimisation", p: "modelled" },
+        { v: "~78% → ~82%", l: "travel payment success, through SQL-led failure analysis and offer-mapping fixes", p: "result" },
+        { v: "13–15%", l: "annual travel TPV growth supported by faster go-lives and optimised routing", p: "result" },
         { v: "Weekly", l: "routing decisions from SQL dashboards", p: "result" }
       ],
       sections: []
@@ -432,56 +433,56 @@ window.NJ = {
       id: "pp-recon", code: "PP-02", seller: "phonepe", cats: ["payments", "mall", "process"],
       name: "Historical payment reconciliation recovery",
       short: "Recon recovery", kind: "PhonePe · Finance & Recon", badge: "PhonePe", date: "2024 – 2025", sort: 202406,
-      price: { v: "₹15+ Cr", u: "recovered", strike: "", off: "with Finance & Recon", prov: "result" },
-      hook: "Traced reconciliation mismatches and coordinated settlement fixes.",
-      poster: { bg: "#3A0E6B", fg: "#FFFFFF", accent: "#FFD166", big: "₹15+ Cr", small: "recovered from reconciliation" },
+      price: { v: "₹15 Cr", u: "recovered", strike: "", off: "with Finance & Recon", prov: "result" },
+      hook: "Historical MDR reconciliation and acquirer negotiations.",
+      poster: { bg: "#3A0E6B", fg: "#FFFFFF", accent: "#FFD166", big: "₹15 Cr", small: "excess processing charges recovered" },
       media: [], links: [],
       zepto: "The expensive failures are the quiet ones — money that drifts rather than money that disappears. At millions of small orders a day, a few rupees of drift per order is a line item.",
       summary: {
         problem: "Mismatches between what was transacted and what settled don't throw errors. They drift.",
-        did: "Led historical payment reconciliation with the Finance and Recon teams — tracing mismatches and coordinating settlement fixes.",
-        landed: "₹15+ Cr recovered. It's also why ReconOS exists."
+        did: "Led historical payment reconciliation with the Finance and Recon teams — tracing MDR mismatches and negotiating with acquirers.",
+        landed: "₹15 Cr in excess processing charges recovered. It's also why ReconOS exists."
       },
       details: [["Teams", "Finance, Recon"], ["Where", "PhonePe · Bengaluru"]],
-      metrics: [{ v: "₹15+ Cr", l: "recovered", p: "result" }],
+      metrics: [{ v: "₹15 Cr", l: "in excess processing charges recovered", p: "result" }],
       sections: []
     },
     {
       id: "pp-migration", code: "PP-03", seller: "phonepe", cats: ["payments", "mall"],
-      name: "Acquiring-bank traffic migration in three months",
-      short: "Bank migration", kind: "PhonePe · Payments", badge: "PhonePe", date: "2024 – 2025", sort: 202405,
-      price: { v: "95%", u: "traffic migrated", strike: "", off: "in 3 months", prov: "result" },
+      name: "Card traffic migration to dedicated MIDs in ~5 months",
+      short: "MID migration", kind: "PhonePe · Payments", badge: "PhonePe", date: "2024 – 2025", sort: 202405,
+      price: { v: "95%+", u: "of card traffic migrated", strike: "", off: "in ~5 months", prov: "result" },
       hook: "Phased routing shifts with live monitoring — without breaking merchant success rates.",
-      poster: { bg: "#EFE6FB", fg: "#3A0E6B", accent: "#5F259F", big: "95%", small: "of payment traffic migrated in 3 months" },
+      poster: { bg: "#EFE6FB", fg: "#3A0E6B", accent: "#5F259F", big: "95%+", small: "of card traffic on dedicated MIDs in ~5 months" },
       media: [], links: [],
       zepto: "Big migrations are won by phasing and monitoring, not by a launch date — the only safe way to move live money, or live traffic, without a dip customers can feel.",
       summary: {
-        problem: "Moving payment traffic between acquiring banks risks merchant success rates at every step.",
+        problem: "Moving card traffic to dedicated MIDs risks merchant success rates at every step.",
         did: "Phased routing shifts with live monitoring.",
-        landed: "95% of payment traffic migrated across acquiring banks in three months."
+        landed: "95%+ of card traffic migrated to dedicated MIDs in ~5 months."
       },
       details: [["Approach", "Phased routing shifts, live monitoring"]],
-      metrics: [{ v: "95%", l: "of payment traffic migrated", p: "result" }],
+      metrics: [{ v: "95%+", l: "of card traffic migrated to dedicated MIDs in ~5 months", p: "result" }],
       sections: []
     },
     {
       id: "pp-golive", code: "PP-04", seller: "phonepe", cats: ["process", "mall"],
       name: "Merchant go-live: onboarding workflow & bulk config tool",
       short: "Go-live workflow", kind: "PhonePe · Onboarding", badge: "PhonePe", date: "2023 – 2025", sort: 202306,
-      price: { v: "53%", u: "cut in Cards go-live time", strike: "", off: "40% NetBanking", prov: "result" },
-      hook: "Mapped MID-to-live onboarding as a 10-stage workflow and removed the friction points.",
-      poster: { bg: "#FFF4E0", fg: "#5A2A00", accent: "#5F259F", big: "360", small: "merchant go-lives in one upload" },
+      price: { v: "53%", u: "cut in Cards onboarding TAT", strike: "", off: "40% NetBanking", prov: "result" },
+      hook: "Digitised the 10-stage MID onboarding workflow on Salesforce.",
+      poster: { bg: "#FFF4E0", fg: "#5A2A00", accent: "#5F259F", big: "360", small: "merchants configured in one batch" },
       media: [], links: [],
       zepto: "Faster go-live is a growth lever, not an ops metric — whether it's a merchant on PhonePe or a new brand, city or dark store going live on Zepto.",
       summary: {
         problem: "Merchant go-live involved many stakeholder teams and slow handoffs.",
-        did: "Mapped MID-to-live onboarding as a 10-stage workflow across stakeholder teams, and defined the requirements for a bulk configuration tool.",
-        landed: "53% / 40% cut in go-live turnaround for Cards / NetBanking, and 360 merchant go-lives in one upload."
+        did: "Digitised the 10-stage MID onboarding workflow on Salesforce (requirements, UAT and cross-team sign-off for SLA breach tracking), and took bulk configuration from prototype to rollout.",
+        landed: "MID onboarding TAT cut by 53% for Cards and 40% for NetBanking, and 25–30 minute setups replaced with 360-merchant batches."
       },
       details: [["Workflow", "10 stages across stakeholder teams"]],
       metrics: [
-        { v: "53% / 40%", l: "cut in go-live turnaround, Cards / NetBanking", p: "result" },
-        { v: "360", l: "merchant go-lives in one upload", p: "result" }
+        { v: "53% / 40%", l: "cut in MID onboarding TAT, Cards / NetBanking", p: "result" },
+        { v: "360", l: "merchants configured per batch, replacing 25–30 minute setups", p: "result" }
       ],
       sections: []
     },
@@ -489,7 +490,7 @@ window.NJ = {
       id: "pp-launches", code: "PP-05", seller: "phonepe", cats: ["payments", "mall", "build"],
       name: "Card network launches & bank integrations",
       short: "Network launches", kind: "PhonePe · Integrations", badge: "PhonePe", date: "2023 – 2025", sort: 202305,
-      price: { v: "4", u: "launches", strike: "", off: "5+ integrations", prov: "result" },
+      price: { v: "4", u: "launches", strike: "", off: "5 integrations", prov: "result" },
       hook: "CVV-less payments, PAR API, Visa Direct and MoneySend — go-live coordinated with the card networks.",
       poster: { bg: "#E8E0F5", fg: "#3A0E6B", accent: "#5F259F", big: "4 + 5", small: "network launches · bank & PSP integrations" },
       media: [], links: [],
@@ -497,12 +498,12 @@ window.NJ = {
       summary: {
         problem: "New card capabilities need coordinated go-live with networks, banks and PSPs.",
         did: "Owned requirements, UAT and go-live with partners.",
-        landed: "4 launches (CVV-less, PAR API, Visa Direct, MoneySend) and 5+ bank and PSP integrations."
+        landed: "4 launches (CVV-less, PAR API, Visa Direct, MoneySend) and 5 bank and PSP integrations."
       },
       details: [["Launches", "CVV-less payments, PAR API, Visa Direct, MoneySend"]],
       metrics: [
         { v: "4", l: "network launches", p: "result" },
-        { v: "5+", l: "bank and PSP integrations", p: "result" }
+        { v: "5", l: "bank and PSP integrations", p: "result" }
       ],
       sections: []
     }
@@ -512,7 +513,7 @@ window.NJ = {
   orders: [
     {
       id: "mu", type: "edu", org: "Masters' Union", logo: "assets/logos/masters-union.svg",
-      title: "PGP in Technology & Business Management (PGP-TBM)", when: "2026 – Present", where: "Gurgaon",
+      title: "PGP in Technology & Business Management (PGP-TBM)", when: "2026 – 2027", where: "Gurgaon",
       status: "ongoing", statusText: "In progress",
       body: "Technology, strategy and business transformation. Co-launched 2 revenue-generating ventures (₹7.3 L combined) and a live AI product.",
       related: ["perfora", "wowworld", "foundit", "prolectro"]
@@ -540,13 +541,14 @@ window.NJ = {
       status: "delivered", statusText: "Delivered · Jun 2025",
       body: "Owned integrations, routing and onboarding for ₹500+ Cr TPV travel merchants, including ixigo and MakeMyTrip — the plumbing beneath the transactions.",
       bullets: [
-        ["₹8 Cr", "saved annually by optimising acquiring-bank allocation and routing across Cards and NetBanking"],
-        ["+4 pp", "travel payment success from A/B testing routes with Growth, Engineering, Success and Testing"],
-        ["₹15+ Cr", "recovered by tracing reconciliation mismatches with Finance and Recon"],
-        ["95%", "of payment traffic migrated across acquiring banks in three months"],
+        ["₹8 Cr", "in projected annual savings identified through merchant-level routing and payment cost optimisation"],
+        ["~78% → ~82%", "travel payment success, through SQL-led failure analysis and offer-mapping fixes"],
+        ["13–15%", "annual travel TPV growth supported by faster merchant go-lives and optimised routing"],
+        ["₹15 Cr", "in excess processing charges recovered through historical MDR reconciliation and acquirer negotiations"],
+        ["95%+", "of card traffic migrated to dedicated MIDs in ~5 months"],
         ["4 launches", "CVV-less payments, PAR API, Visa Direct and MoneySend"]
       ],
-      track: [["Promoted", "Jul 2024"], ["Routing & recon", "₹8 Cr + ₹15 Cr"], ["Migration", "95% in 3 months"], ["Delivered", "Jun 2025"]],
+      track: [["Promoted", "Jul 2024"], ["Routing & recon", "₹8 Cr + ₹15 Cr"], ["Migration", "95%+ in ~5 months"], ["Delivered", "Jun 2025"]],
       related: ["pp-routing", "pp-recon", "pp-migration", "pp-launches"]
     },
     {
@@ -555,12 +557,12 @@ window.NJ = {
       status: "delivered", statusText: "Delivered · Jun 2024",
       body: "Merchant onboarding, bank integrations and the go-live process.",
       bullets: [
-        ["53% / 40%", "cut in go-live turnaround for Cards and NetBanking, by mapping MID-to-live as a 10-stage workflow"],
-        ["360", "merchant go-lives in one upload, from defining requirements for a bulk configuration tool"],
-        ["5+", "bank and PSP integrations — requirements, UAT and go-live with partners"],
+        ["53% / 40%", "cut in MID onboarding TAT for Cards and NetBanking, by digitising the 10-stage workflow on Salesforce"],
+        ["360", "merchants per batch, replacing 25–30 minute setups by taking bulk configuration from prototype to rollout"],
+        ["5", "bank and PSP integrations: partner requirements, UAT and go-live coordination"],
         ["Weekly", "routing decisions informed by SQL dashboards of success rates, bank traffic and error codes"]
       ],
-      track: [["Joined", "Jun 2023"], ["Onboarding", "10-stage workflow"], ["Bulk tool", "360 in one upload"], ["Promoted", "Jul 2024"]],
+      track: [["Joined", "Jun 2023"], ["Onboarding", "10-stage workflow"], ["Bulk config", "360 per batch"], ["Promoted", "Jul 2024"]],
       related: ["pp-golive", "pp-launches"]
     },
     {
@@ -571,9 +573,15 @@ window.NJ = {
     },
     {
       id: "school", type: "edu", org: "Saint Kabir Public School", logo: "assets/logos/school.svg",
-      title: "CBSE Class XII (Commerce) · 94.8%", when: "2018", where: "Chandigarh",
+      title: "CBSE Class XII (Commerce) · 94.8%", when: "2020", where: "Chandigarh",
+      status: "delivered", statusText: "Delivered · 2020",
+      body: "Top 5% of batch. Outclass Team President."
+    },
+    {
+      id: "gurukul", type: "edu", org: "The Gurukul School", logo: "assets/logos/school.svg",
+      title: "CBSE Class X · 93.4%", when: "2018", where: "Panchkula",
       status: "delivered", statusText: "Delivered · 2018",
-      body: "Outclass Team President."
+      body: "Senior School Prefect."
     }
   ],
 

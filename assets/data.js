@@ -321,7 +321,7 @@ window.NJ = {
       id: "h2h", code: "CASE-07", seller: "cogent", cats: ["gtm", "build"],
       name: "H2H — 0→1 career-prep product: pricing, growth & launch",
       short: "H2H at Cogent", kind: "Professional · 0→1 product", badge: "Launched", date: "Aug 2025 – Jun 2026", sort: 202508,
-      price: { v: "~$95K", u: "gross bookings in 2 months, modelled", strike: "", off: "60+ user interviews", prov: "modelled" },
+      price: { v: "~$95K", u: "modelled gross bookings", strike: "", off: "60+ user interviews", prov: "modelled" },
       hook: "From pay-after-placement to upfront pricing, then a launch plan modelled at ~$95K gross bookings in two months.",
       poster: { bg: "#E3EEFF", fg: "#0B3C7D", accent: "#1C6DD0", big: "~$95K", small: "modelled gross bookings in 2 months" },
       media: [],

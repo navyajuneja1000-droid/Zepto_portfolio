@@ -167,7 +167,7 @@
       '<div class="fl qr"><img src="assets/qr-linkedin.svg" alt=""><span><b>Scan to connect</b>LinkedIn</span></div></div></section>';
   }
   function offers() {
-    var O = [["pp-recon", "₹15 Cr", "excess charges recovered", "#F3E8FF", "#5A189A"], ["pp-routing", "₹8 Cr / yr", "projected savings via routing", "#E7F8EE", "#13703A"], ["pp-golive", "−53%", "onboarding TAT, Cards", "#FFF1E6", "#9A3D00"], ["h2h", "~$110K", "in 2 months at 6x ROAS", "#FFE8EF", "#B0103E"]];
+    var O = [["pp-recon", "₹15 Cr", "excess charges recovered", "#F3E8FF", "#5A189A"], ["pp-routing", "₹8 Cr / yr", "projected savings via routing", "#E7F8EE", "#13703A"], ["pp-golive", "−53%", "onboarding TAT, Cards", "#FFF1E6", "#9A3D00"], ["h2h", "60+", "interviews behind a pricing pivot", "#FFE8EF", "#B0103E"]];
     return '<div class="offers">' + O.map(function (o) { return '<a href="#/pn/' + o[0] + '" style="background:' + o[3] + ";color:" + o[4] + '"><b>' + o[1] + "</b><span>" + o[2] + "</span>" + I.chev + "</a>"; }).join("") + "</div>";
   }
   function catTiles() {
@@ -304,7 +304,7 @@
   function vOrders(qs) {
     var open = qs.o || "";
     return '<div class="wrap narrow"><h1 class="ph">Your orders</h1><p class="mut">Experience and education, most recent first.</p>' +
-      '<div class="osum"><div class="big"><small>Total experience</small><b>~3 years</b><em>Jun 2023 – Jun 2026</em></div><div><small>PhonePe · payments</small><b>2 yrs</b><em>₹8 Cr + ₹15 Cr</em></div><div><small>Cogent · 0→1</small><b>10 mo</b><em>4.6× sign-ups</em></div><div><small>MU ventures</small><b>₹7.3 L</b><em>revenue, 2 ventures</em></div></div>' +
+      '<div class="osum"><div class="big"><small>Total experience</small><b>~3 years</b><em>Jun 2023 – Jun 2026</em></div><div><small>PhonePe · payments</small><b>2 yrs</b><em>₹8 Cr + ₹15 Cr</em></div><div><small>Cogent · 0→1</small><b>10 mo</b><em>60+ interviews</em></div><div><small>MU ventures</small><b>₹7.3 L</b><em>revenue, 2 ventures</em></div></div>' +
       '<div class="ol">' + D.orders.map(function (o) {
         return '<div class="oc' + (open === o.id ? " open" : "") + '" id="o-' + o.id + '"><button class="oc-r" data-act="otoggle" data-id="' + o.id + '" aria-expanded="' + (open === o.id) + '"><img src="' + o.logo + '" alt=""><span class="oc-t"><span class="st ' + (o.status === "ongoing" ? "on" : "") + '">' + (o.status === "ongoing" ? I.clock : I.check) + esc(o.statusText) + "</span><b>" + esc(o.org) + '</b><span class="t">' + esc(o.title) + '</span><span class="w">' + esc(o.when) + " · " + esc(o.where) + " · " + (o.type === "edu" ? "Education" : "Work") + "</span></span>" + I.chevD + "</button>" +
           '<div class="oc-b"><p>' + esc(o.body) + "</p>" +

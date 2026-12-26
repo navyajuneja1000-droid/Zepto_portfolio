@@ -321,29 +321,29 @@ window.NJ = {
       id: "h2h", code: "CASE-07", seller: "cogent", cats: ["gtm", "build"],
       name: "H2H — 0→1 career-prep product: pricing, growth & launch",
       short: "H2H at Cogent", kind: "Professional · 0→1 product", badge: "Launched", date: "Aug 2025 – Jun 2026", sort: 202508,
-      price: { v: "~$110K", u: "revenue in 2 months", strike: "", off: "6x ROAS", prov: "result" },
-      hook: "From pay-after-placement to upfront pricing, then a launch that made ~$110K in two months.",
-      poster: { bg: "#E3EEFF", fg: "#0B3C7D", accent: "#1C6DD0", big: "~$110K", small: "in 2 months at 6x ROAS" },
+      price: { v: "~$95K", u: "gross bookings in 2 months, modelled", strike: "", off: "60+ user interviews", prov: "modelled" },
+      hook: "From pay-after-placement to upfront pricing, then a launch plan modelled at ~$95K gross bookings in two months.",
+      poster: { bg: "#E3EEFF", fg: "#0B3C7D", accent: "#1C6DD0", big: "~$95K", small: "modelled gross bookings in 2 months" },
       media: [],
       links: [],
       zepto: "Pricing on the outcome the buyer is stuck at — not on feature count — is the instinct behind a membership like Zepto Pass: price the tier on what the customer actually saves, so the upgrade sells itself.",
       summary: {
         problem: "US job seekers were buying point solutions (CV writers, LinkedIn optimisers, interview coaching) and still not getting callbacks. H2H's own offer, pay after placement (an ISA), left revenue waiting on each customer's job search.",
-        did: "Pivoted to upfront pricing after 60+ interviews, a payback analysis and 15+ rivals. Built a 5-metric LinkedIn scoring model (0–100), packaged ~30 features into 3 tiers ($499 to $1,300), launched to 2 personas across 5 priority US states, and ran the funnel experiments.",
-        landed: "~$110K in 2 months at 6x ROAS. Sign-ups grew 4.6×, 8% of 1,500+ sign-ups converted to paid, 22% of $499 buyers upgraded, and 90% of 150+ orders were delivered on time."
+        did: "Drove the ISA-to-upfront pricing pivot via 60+ user interviews, 15+ competitor reviews and payback analysis. Built a 0–100 LinkedIn scoring rubric, packaged ~30 features into 3 tiers ($499 to $1,300), defined launch success metrics, and prioritised 20 US states.",
+        landed: "The pivot, pricing, roadmap and launch plan. Modelled launch figures: ~$95K gross bookings in 2 months, monthly sign-ups up 4.6× (65 to 300), ~8% paid conversion (120 of 1,580), and 90% on-time delivery across 130+ orders."
       },
       details: [
         ["My role", "Assistant Project Manager — discovery, pricing, packaging, launch, growth experiments and delivery"],
         ["When", "Aug 2025 – Jun 2026 · Remote"],
-        ["Market", "US job seekers · 2 personas · 5 priority states"],
+        ["Market", "US job seekers · 2 personas · 20 prioritised states"],
         ["Output", "Upfront pricing, 3 tiers, a 0–100 LinkedIn score, the launch, delivery SLAs"]
       ],
       metrics: [
-        { v: "~$110K", l: "revenue in 2 months at 6x ROAS", p: "result" },
-        { v: "4.6×", l: "sign-ups: form drop-off cut from 72% to 45%, 18% of drop-offs recovered via email", p: "result" },
-        { v: "8%", l: "of 1,500+ sign-ups converted to paid, with a free résumé audit as the lead magnet", p: "result" },
-        { v: "22%", l: "of $499 buyers upgraded across the 3 tiers", p: "result" },
-        { v: "90%", l: "on-time delivery across 150+ orders", p: "result" },
+        { v: "~$95K", l: "gross bookings in 2 months", p: "modelled" },
+        { v: "4.6×", l: "organic monthly sign-ups (65 to 300), with sign-up drop-off from 72% to 45%", p: "modelled" },
+        { v: "~8%", l: "paid conversion (120 of 1,580), with a free résumé audit and purchase flow", p: "modelled" },
+        { v: "90%", l: "on-time delivery across 130+ orders", p: "modelled" },
+        { v: "20", l: "US states prioritised on persona, job-market and audience-reach scores", p: "result" },
         { v: "60+", l: "interviews, a payback analysis and 15+ rivals behind the pricing pivot", p: "result" }
       ],
       sections: [
@@ -351,15 +351,15 @@ window.NJ = {
           p: "H2H began as an ISA: the customer pays once hired, so revenue waits on someone else's hiring cycle. After 60+ interviews, a payback analysis and benchmarking 15+ rivals, it moved to upfront pricing." },
         { h: "Priced on where the buyer is stuck",
           tiers: [["Interview Accelerator", "$499", "Stuck before the interview"], ["Offer Builder", "$899", "Stuck at conversion"], ["Offer Accelerator", "$1,300", "Stuck at the offer"]],
-          p: "About 30 features packaged into three tiers, each named for where the buyer is failing. A 5-metric LinkedIn scoring model (0–100) made profile gaps measurable and anchored which tier a buyer needed, so the upgrade is a diagnosis rather than an upsell. 22% of $499 buyers upgraded." },
+          p: "About 30 features packaged into three tiers, each named for where the buyer is failing. A 5-metric LinkedIn scoring model (0–100) made profile gaps measurable and anchored which tier a buyer needed, so the upgrade is a diagnosis rather than an upsell." },
         { h: "Two personas, failing for opposite reasons",
           compare: [["The Tech Transitioner · 22.6M", "26–40, moving into tech from sales, ops, teaching. Real skills buried in non-tech language; no portfolio."], ["The ATS Victim · 25.6M", "22–35, already qualified, 50–100+ applications a week off one generic résumé, auto-rejected on keywords."]],
-          p: "H2H launched to both. Addressable figures are platform-derived estimates (Modelled)." },
+          p: "H2H was designed for both. Addressable figures are platform-derived estimates (Modelled)." },
         { h: "Growth: fixing the funnel",
-          steps: [["The form · drop-off 72% → 45%", "Cut the sign-up form's drop-off from 72% to 45%."], ["Email recovery · 18% back", "Followed up the people who left the form; 18% of them came back."], ["Lead magnet · 8% to paid", "A free résumé audit, shipped with Engineering, as the first step. 8% of 1,500+ sign-ups went on to pay."]],
-          p: "Launched to 2 personas across 5 priority US states: ~$110K in 2 months at 6x ROAS, with sign-ups up 4.6×." },
+          steps: [["The form · drop-off 72% → 45%", "Optimised sign-up flow, modelled to take drop-off from 72% to 45%."], ["Lead magnet · ~8% to paid", "A free résumé audit and purchase flow, built with Engineering, as the first step. Modelled at 120 paid of 1,580 sign-ups."]],
+          p: "Modelled: ~$95K gross bookings in 2 months, with organic monthly sign-ups up 4.6× (65 to 300)." },
         { h: "Delivery",
-          p: "SLAs, SOPs and hand-offs set across 3 teams held on-time delivery at 90% across 150+ orders." }
+          p: "Defined SLAs, SOPs and hand-offs across 3 teams, modelled at 90% on-time delivery across 130+ orders." }
       ]
     },
 
@@ -522,17 +522,17 @@ window.NJ = {
       id: "cogent", type: "work", org: "Cogent Infotech", logo: "assets/logos/cogent.svg",
       title: "Assistant Project Manager – Product Development", when: "Aug 2025 – Jun 2026", where: "Remote",
       status: "delivered", statusText: "Delivered · Jun 2026",
-      body: "Took H2H (Human to Human), an expert-led US career-prep program, from pay-after-placement (ISA) to upfront pricing, then launched it and ran the growth experiments. Owned discovery, pricing, packaging, launch and delivery.",
+      body: "Took H2H (Human to Human), an expert-led US career-prep program, from pay-after-placement (ISA) to upfront pricing. Owned discovery, pricing, packaging, the launch roadmap and delivery design. Launch figures below are modelled.",
       bullets: [
-        ["~$110K", "in 2 months at 6x ROAS, launching H2H to 2 personas across 5 priority US states"],
-        ["4.6×", "sign-ups, by cutting form drop-off from 72% to 45% and recovering 18% of drop-offs via email"],
-        ["8%", "of 1,500+ sign-ups converted to paid, with a free résumé audit shipped with Engineering as the lead magnet"],
+        ["~$95K", "modelled gross bookings in 2 months"],
+        ["4.6×", "modelled organic growth in monthly sign-ups (65 to 300), with drop-off from 72% to 45%"],
+        ["~8%", "modelled paid conversion (120 of 1,580), with a free résumé audit and purchase flow built with Engineering"],
         ["60+", "interviews, a payback analysis and 15+ rivals behind the pivot from pay-after-placement (ISA) to upfront pricing"],
         ["0–100", "LinkedIn scoring model on 5 metrics that made profile gaps measurable and anchored all 3 tiers"],
-        ["22%", "of $499 buyers upgraded, after packaging ~30 features into 3 tiers ($499 to $1,300)"],
-        ["90%", "on-time delivery across 150+ orders, by setting SLAs, SOPs and hand-offs for 3 teams"]
+        ["20", "US states prioritised on persona, job-market and audience-reach scores"],
+        ["90%", "modelled on-time delivery across 130+ orders, with SLAs, SOPs and hand-offs defined for 3 teams"]
       ],
-      track: [["Joined", "Aug 2025"], ["Pivot", "ISA → upfront pricing"], ["Launch", "~$110K in 2 months"], ["Delivered", "Jun 2026"]],
+      track: [["Joined", "Aug 2025"], ["Pivot", "ISA → upfront pricing"], ["Launch plan", "Roadmap, pricing, metrics"], ["Delivered", "Jun 2026"]],
       related: ["h2h"]
     },
     {
